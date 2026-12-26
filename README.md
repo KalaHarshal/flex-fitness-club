@@ -31,21 +31,11 @@ npm run preview
 
 Playwright starts its own preview server on port 4173. Close any previous preview before running the tests. Linux development machines may need `npx playwright install --with-deps chromium`. The GitHub Actions workflow runs these checks on pushes and pull requests. The test suite uses desktop and mobile Chromium viewports.
 
-## Publish on GitHub and Vercel
+## Deployment
 
-1. Create an empty GitHub repository called `flex-fitness-club`. Leave README and license creation unchecked. Extract the ZIP and open the folder containing this file.
-2. Replace YOUR_USERNAME with your GitHub username, then run the following commands in that folder.
+The [live demo](https://flex-fitness-club.vercel.app/) runs on Vercel. Vite builds the project from the repository root with `npm run build` and emits static assets in `dist`. The build settings are in vercel.json.
 
-```sh
-git init -b main
-git add .
-git commit -m "Build Flex Fitness Club training and trial website"
-git remote add origin https://github.com/YOUR_USERNAME/flex-fitness-club.git
-git push -u origin main
-```
-
-3. In [Vercel](https://vercel.com/new), import the repository. Keep the root directory at the folder containing package.json. Use Vite, build command `npm run build`, output directory `dist`. The project includes vercel.json.
-4. Deploy. Open the resulting URL on a phone and a desktop. Check the first scroll, session selection and WhatsApp link. Add the live URL to the GitHub About panel and portfolio.
+To deploy a fork, import it as a new Vite project in Vercel and keep the project root unchanged. After deployment, check the first scroll, session selection and WhatsApp handoff on both a phone and a desktop.
 
 ## Configure a real club
 
