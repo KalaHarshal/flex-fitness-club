@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Flex Fitness Club — Baner, Pune</title>
+    <meta
+      name="description"
+      content="Explore training, coaching and classes at Flex Fitness Club. A gym concept for Baner, Pune."
+    />
+    <meta name="theme-color" content="#101110" />
+    <meta property="og:title" content="Flex Fitness Club — Baner, Pune" />
+    <meta
+      property="og:description"
+      content="Explore the training floor, find a class and plan a first session. A gym website concept by Harshal Kala."
+    />
+    <link rel="icon" href="/flex.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <div id="load" aria-hidden="true">FLEX <span>0 KG</span></div>
+    <header>
+      <a class="brand" href="#home" aria-label="Flex Fitness Club home"
+        ><svg viewBox="0 0 58 54" width="49">
+          <path
+            fill="#D4FF00"
+            d="M16 2H58L48 15H12Z M10 21H44L34 34H21L15 52H0Z"
+          /></svg
+        ><span>FLEX<small>FITNESS CLUB</small></span></a
+      >
+      <nav id="navigation">
+        <a href="#plans">Coaching</a><a href="#goals">Goals</a
+        ><a href="#zones">Training zones</a><a href="#schedule">Classes</a
+        ><a href="#rates">Membership</a><a href="#visit">Contact</a>
+      </nav>
+      <a class="cta" href="#trial">Plan a free trial</a
+      ><button
+        id="menu"
+        aria-controls="navigation"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        Menu
+      </button>
+      <div id="meter"></div>
+    </header>
+    <div id="weight" aria-hidden="true"></div>
+    <main>
+      <section id="home">
+        <div class="pin hero">
+          <div class="halo"></div>
+          <div class="place">BANER, PUNE <time></time></div>
+          <h1>
+            <span>YOUR<br />PACE<em>.</em></span>
+            <span>YOUR<br />POWER<em>.</em></span>
+          </h1>
+          <img
+            id="athlete"
+            fetchpriority="high"
+            alt="Athlete holding a curl bar"
+            src="media/hero.webp"
+          />
+          <div class="stats">
+            <div><a href="#plans">1:1 coaching</a></div>
+            <div><a href="#zones">04 training zones</a></div>
+          </div>
+          <div class="invite">
+            <a class="cta" href="#trial">Plan a free trial</a>
+          </div>
+          <a class="scroll" href="#plans">SCROLL TO EXPLORE</a
+          ><small class="demo">FLEX FITNESS CLUB　 /　 PUNE</small>
+        </div>
+      </section>
+      <section id="plans">
+        <div class="pin split">
+          <div>
+            <span class="eyebrow">01　 /　 PERSONAL TRAINING</span>
+            <h2>
+              <span>A PLAN</span><span>BUILT</span
+              ><span>FOR <em>YOU.</em></span>
+            </h2>
+            <p>
+              Bring your weekly schedule and a goal. Your coach will walk you
+              through the equipment and build a routine you can repeat.
+            </p>
+          </div>
+          <div class="stack">
+            <img src="media/1.webp" alt="Coach supervising a squat" /><img
+              loading="lazy"
+              src="media/2.webp"
+              alt="Coach checking form"
+            /><img
+              loading="lazy"
+              src="media/4.webp"
+              alt="Coach with a client"
+            />
+          </div>
+        </div>
+      </section>
+      <section id="gear">
+        <span class="eyebrow">02　 /　 EQUIPMENT</span>
+        <h2>THE TRAINING FLOOR.</h2>
+        <p>
+          From the first warm-up on the treadmill to the last set at the rack.
+        </p>
+        <div class="row"></div>
+        <div class="row"></div>
+      </section>
+      <section id="goals">
+        <div class="pin split">
+          <div>
+            <span class="eyebrow">03　 /　 CHOOSE YOUR GOAL</span>
+            <div id="list"></div>
+            <p id="tip"></p>
+            <strong id="match"></strong>
+          </div>
+          <div class="goalpic"></div>
+        </div>
+      </section>
+      <section id="zones">
+        <div class="pin">
+          <div id="films"></div>
+          <div class="veil"></div>
+          <div class="zonecopy">
+            <span class="eyebrow">04　 /　 TRAINING ZONES</span>
+            <h2 id="zone"></h2>
+            <p id="desc"></p>
+          </div>
+          <div class="zonebar"></div>
+          <button id="play" aria-label="Pause video">Ⅱ</button>
+        </div>
+      </section>
+      <section id="progress" class="split">
+        <div>
+          <span class="eyebrow">05　 /　 PROGRESS</span>
+          <h2>SMALL WINS.<br /><em>BIG MOVES.</em></h2>
+          <p>
+            Track the little things. An extra rep, a smoother lift, a week of
+            showing up. Slide between two ways to train your arms.
+          </p>
+          <div class="orbit">
+            <span>FIRST VISIT</span><span>FIRST LIFT</span><span>NEW BEST</span
+            ><b>F</b>
+          </div>
+        </div>
+        <div class="compare">
+          <img loading="lazy" alt="Barbell curl" src="media/15.webp" /><img
+            loading="lazy"
+            alt="Dumbbell curl"
+            src="media/0.webp"
+          />
+          <div class="divider">&harr;</div>
+          <input
+            aria-label="Compare dumbbell and barbell curls"
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+          /><small>DUMBBELL</small><small>BARBELL</small>
+        </div>
+      </section>
+      <section id="schedule">
+        <span class="eyebrow">06　 /　 SAMPLE TIMETABLE</span>
+        <h2>THIS WEEK.</h2>
+        <div class="days" role="group" aria-label="Day of week"></div>
+        <div id="sessions" aria-live="polite"></div>
+      </section>
+      <section id="reviews" hidden>
+        <h2>CLUB VOICES.</h2>
+        <button>Pause reviews</button>
+        <div class="quotes"></div>
+      </section>
+      <section id="rates">
+        <span class="eyebrow">07　 /　 MEMBERSHIPS</span>
+        <h2>YOUR MOVE.</h2>
+        <p>
+          Sample rates for Baner. Both paid plans include gym access and group
+          sessions.
+        </p>
+        <div class="offers"></div>
+      </section>
+      <section id="final">
+        <div>
+          <span class="eyebrow">FLEX FITNESS CLUB</span>
+          <h2>START TRAINING<br />TODAY.</h2>
+          <a class="cta" href="#trial">Plan a free trial</a>
+        </div>
+      </section>
+      <section id="visit">
+        <div>
+          <span class="eyebrow">08　 /　 CONTACT</span>
+          <h2>VISIT FLEX.</h2>
+          <p>Baner, Pune, Maharashtra</p>
+          <a
+            class="map"
+            href="https://www.google.com/maps/search/?api=1&amp;query=Baner+Pune"
+            target="_blank"
+            rel="noopener"
+            ><span>Explore Baner on Google Maps</span></a
+          >
+          <details open>
+            <summary>When can I train?</summary>
+            <p>
+              Sample hours, India time<br />Monday to Saturday · 6 am – 10 pm<br />Sunday
+              · 7 am – 2 pm
+            </p>
+          </details>
+          <details>
+            <summary>What should I bring?</summary>
+            <p>
+              Wear comfortable training shoes and bring a towel and water
+              bottle. Arrive ten minutes early for a quick tour.
+            </p>
+          </details>
+          <details>
+            <summary>How do I confirm a session?</summary>
+            <p>
+              Prepare your request and send it to a coach on WhatsApp. A coach
+              must confirm your time before you visit.
+            </p>
+          </details>
+        </div>
+        <form id="trial">
+          <h3>YOUR FIRST VISIT</h3>
+          <p>
+            Choose a time and prepare a WhatsApp message. This demo has no live
+            booking desk.
+          </p>
+          <label
+            >First name<input
+              required
+              maxlength="45"
+              pattern=".*\S.*"
+              name="firstName"
+              placeholder="Your first name"
+              autocomplete="given-name"
+          /></label>
+          <label
+            >Interested in<select name="plan">
+              <option>Free trial</option>
+              <option>Monthly</option>
+              <option>Annual</option>
+            </select></label
+          >
+          <label
+            >Preferred session<select name="session">
+              <option>Gym introduction</option>
+            </select></label
+          >
+          <button class="cta">Prepare enquiry</button
+          ><output aria-live="polite"></output>
+          <div id="actions" hidden>
+            <a id="wa" target="_blank" rel="noopener">Open WhatsApp</a
+            ><button type="button" id="copy">Copy message</button
+            ><small></small>
+          </div>
+        </form>
+      </section>
+    </main>
+    <aside>
+      Flex Fitness Club is a portfolio concept by Harshal Kala. All photography
+      and videos are illustrative.
+    </aside>
+    <footer>
+      <a href="#home">FLEX FITNESS CLUB</a
+      ><a href="credits.txt" target="_blank">Stock media sources</a
+      ><button id="motion">Reduce motion</button>
+    </footer>
+  </body>
+</html>

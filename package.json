@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource/anton": "^6.0.0",
+    "gsap": "^3.13.0",
+    "three": "^0.170.0"
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "test": "playwright test",
+    "check": "prettier --check src index.html tests"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.6"
+  },
+  "name": "flex-fitness-club",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true
+}
